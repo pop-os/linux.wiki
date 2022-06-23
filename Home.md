@@ -1,1 +1,1 @@
-Welcome to the linux wiki!
+[Kernel Update Procedure](../Kernel-Update-Procedure)
